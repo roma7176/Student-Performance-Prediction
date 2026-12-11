@@ -139,3 +139,77 @@ button[data-baseweb="tab"][aria-selected="true"] p { color: var(--navy); font-we
   .result-value { font-size: 2.6rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ---------- Fix widget colors ---------- */
+
+/* Text inputs */
+[data-baseweb="input"] input,
+[data-baseweb="textarea"] textarea {
+    background-color: #FFFFFF !important;
+    color: #102B53 !important;
+    -webkit-text-fill-color: #102B53 !important;
+}
+
+/* Select boxes */
+[data-baseweb="select"] > div {
+    background-color: #FFFFFF !important;
+    color: #102B53 !important;
+}
+
+[data-baseweb="select"] input,
+[data-baseweb="select"] span {
+    color: #102B53 !important;
+}
+
+/* Dropdown menus */
+[data-baseweb="popover"],
+[data-baseweb="menu"],
+[role="listbox"] {
+    background-color: #FFFFFF !important;
+    color: #102B53 !important;
+}
+
+[role="option"] {
+    background-color: #FFFFFF !important;
+    color: #102B53 !important;
+}
+
+[role="option"]:hover {
+    background-color: #F3F4F9 !important;
+}
+
+/* Input labels and help text */
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p,
+[data-testid="stCaptionContainer"] p {
+    color: #102B53;
+}
+
+/* Cards */
+.stat-card,
+.info-card,
+.callout,
+[data-testid="stMetric"],
+[data-testid="stForm"] {
+    background-color: #FFFFFF;
+    color: #102B53;
+}
+
+/* Card text */
+.stat-card *,
+.info-card *,
+.callout * {
+    color: #102B53;
+}
+
+/* Tables */
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    background-color: #FFFFFF;
+    color: #102B53;
+}
+
+/* Keep main content readable */
+[data-testid="stAppViewContainer"] {
+    color: #102B53;
+}
