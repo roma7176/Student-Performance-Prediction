@@ -131,27 +131,33 @@ The application allows users to explore the dataset and interact with the Machin
 ## Project Structure
 
 ```text
+## Project Structure
+
+```text
 Student-Performance-Prediction/
 │
 ├── final/
-│   └── student_performance_app/
-│       ├── app.py
-│       ├── pages/
-│       └── requirements.txt
-│
-├── Dataset/
-│   ├── Original/
-│   └── Cleaned/
-│
-├── Notebook/
-│   └── Student_Performance_Prediction_Final.ipynb
-│
-├── Report/
-│   └── Student_Performance_Prediction_Report.pdf
-│
-├── Study/
+│   ├── Datasets/
+│   │   ├── Original Datasets/
+│   │   └── Cleaned Datasets/
+│   │
+│   ├── Notebook/
+│   ├── Study/
+│   ├── Report/
+│   ├── Presentation/
+│   │
+│   ├── student_performance_app/
+│   │   ├── app.py
+│   │   ├── pages/
+│   │   ├── utils/
+│   │   ├── assets/
+│   │   ├── data/
+│   │   └── requirements.txt
+│   │
+│   └── requirements.txt
 │
 └── README.md
+```
 ```
 
 ## How to Run the Project Locally
